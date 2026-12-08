@@ -13,14 +13,18 @@ Our areas of interest include:
 - AI & ML
 - Software automation
 
-## Our Mission
-
-Our mission is to build meaningful open-source software while fostering a collaborative environment where developers can learn, innovate, and tackle challenging engineering problems.
+## Sponsors ❤️
+- [@ethan-gobi](https://github.com/ethan-gobi) 
 
 ## Open Source
 
 We believe in transparency, collaboration, and accessible technology. Most of our projects are developed openly, and we welcome contributions, feedback, and new ideas from the community.
 
+## Our Mission
+
+Our mission is to build meaningful open-source software while fostering a collaborative environment where developers can learn, innovate, and tackle challenging engineering problems.
+
 ## Get Involved
 
 Explore our repositories, open an issue, submit a pull request, or participate in project discussions.
+
