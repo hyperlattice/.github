@@ -13,8 +13,9 @@ Our areas of interest include:
 - AI & ML
 - Software automation
 
-## Sponsors ❤️
-- [@ethan-gobi](https://github.com/ethan-gobi) 
+## Supported by ❤️
+- [@ethan-gobi](https://github.com/ethan-gobi)
+- [exa.ai](https://exa.ai/)
 
 ## Open Source
 
