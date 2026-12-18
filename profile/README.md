@@ -1,6 +1,6 @@
 # Hyperlattice
 
-Hyperlattice is an open-source software organization focused on building efficient, reliable, and accessible software. We are a collaborative team of developers exploring complex technical problems through experimentation, research, and engineering.
+Hyperlattice is an open-source software & research organization focused on building efficient, reliable, and accessible software. We are a collaborative team of developers exploring complex technical problems through experimentation, research, and engineering.
 
 ## What We Do
 
