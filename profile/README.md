@@ -8,7 +8,6 @@ Our areas of interest include:
 
 - High-performance computing (HPC)
 - Distributed systems
-- Terminal user interfaces (TUIs)
 - Developer tools and infrastructure
 - AI & ML
 - Software automation
